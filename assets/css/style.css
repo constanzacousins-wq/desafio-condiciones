@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 40px;
+}
+
+.stickers {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin: 30px 0;
+}
+
+.stickers div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stickers img {
+    width: 260px;
+    height: 260px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.stickers input {
+    width: 70px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+button {
+    display: block;
+    margin: 25px auto;
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+#resultado-stickers {
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.home {
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #f8d7ff, #d7ecff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-card {
+    background-color: white;
+    padding: 50px;
+    border-radius: 24px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.home-card h1 {
+    margin-top: 0;
+    font-size: 42px;
+}
+
+.home-card p {
+    margin-bottom: 35px;
+    font-size: 18px;
+}
+
+.menu-desafios {
+    display: flex;
+    gap: 20px;
+}
+
+.menu-desafios a {
+    text-decoration: none;
+    color: black;
+    background-color: #f5e1ff;
+    padding: 25px;
+    border-radius: 18px;
+    width: 150px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu-desafios a:hover {
+    transform: translateY(-5px);
+    background-color: #ffd6ea;
+}
+
+.menu-desafios span {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+footer {
+    position: fixed;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    color: #5f5f5f;
+}
+
+footer strong {
+    color: #3b3b3b;
+}
